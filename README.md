@@ -1,0 +1,1 @@
+# Sql-Dosyalar-na-yetki-verme-
